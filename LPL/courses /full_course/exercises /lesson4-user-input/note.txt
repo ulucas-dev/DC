@@ -1,0 +1,14 @@
+Aqui não tem muito que falar 
+
+Apenas aprendi uma forma de pegar os dados que são digitados num campo de entrada do tipo input
+
+Exemplo: let userName;
+
+    document.getElementById('mySubmit').onclick = function(){
+
+        userName = document.getElementById('text').value;
+        document.getElementById('myH1').textContent = `Hello ${userName}, you're Welcome`
+
+    }
+
+Nota: Existe um parametro chamado window.prompt que serve para disparar uma caixinha que espera uma entreda
