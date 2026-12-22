@@ -1,0 +1,27 @@
+% ==> acho que isso é cálculo de resto
+
+//incrementa
+
+++ ==>
+
+//decremeto
+
+-- ==>
+
+//-----------------//
+
++=1 ==>
+
+-=1 ==>
+
+*=1 ==>
+
+/=1 ==>  
+
+**1 ==>
+
+//Regras
+
+Existe uma regra fundamental, que vamos chamar de regra de prioridade 
+
+1.Essa regra consiste em priorizar primeiro oq estiver dentro de parenteses, depois expoente, depois divisão, depois multiplicação, depois subtração, depois adição.

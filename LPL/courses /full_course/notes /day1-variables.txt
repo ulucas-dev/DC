@@ -1,0 +1,54 @@
+Exitem alguns tipos ou formas de declaração de variaveis
+
+Mas antes de dizer quais são preciso que entendas de uma vez por todas o que são variaveis:
+
+Variaveis: São espaços reservados(gavetas etiquedas) onde podemos armazenar valores dos mais variados tipos...
+
+
+exemplo: 
+
+uma variavel pode ser um elemento de entrada de dados
+
+
+Html file:  <!DOCTYPE html>
+            <html lang="en">
+            <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="index.css">
+            <title>Variebles</title>
+            </head>
+            <body>
+    
+            <input type="text" id="texto">
+        
+            <script src="script.js"></script>
+
+            </body>
+            </html>
+
+Js file = let texto = document.getElementById('texto').value;
+
+Com esse código simples, tudo o que for digitado no campo input posteriomente será armazenado na variavel texto.
+
+//Variaveis
+
+let ==> Forma de declaração, onde vc diz que o valor dessa "gaveta etiqueda" pode mudar, ou seja, é variavel.
+
+Exemplo: let nome = "Silvio";
+
+         nome = "Ulucas"
+
+const ==> Forma de declaração, onde vc diz que o valor dessa "gaveta etiquetada" não pode mudar, ou seja, é constante.
+
+var ==> Forma de declaração, onde é praticamente a mesma coisa que o let mas é a forma antiga e menos usual.
+
+//De creba, Tipo de dados 
+
+Exitem varios tipos de dados mas os que mais se destacam são:
+
+String:Aqui se trabalha com caracteres naturais de texto (Letras)
+Bool: Aqui só se trabalha com valores binários (1 e 0) ou seja verdadeiro oou falso[true and false]
+Number:
+    Dentro do Number podemos encontrar os diferentes conjuntos númericos:
+        Inteiros, Reais, Decimais, Naturais...
