@@ -1,0 +1,4 @@
+Não da pra converter de String para Number
+
+Um valor convertido para Bool só dará falso se esse valor for null (nulo) ou undefined (indefinido)
+        Mas olhe lá até por que num caso '0' faria sentido por que ai já não estariamos a falar só do tipo de dados mas também o valor por isso daria pra fazer a converção
