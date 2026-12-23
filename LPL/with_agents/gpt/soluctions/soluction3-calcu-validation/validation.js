@@ -4,30 +4,37 @@ let p3 = document.getElementById('p3');
 
 document.getElementById('btn').onclick = function(){
 
-    const price = Number(document.getElementById('price').value);
+    const price = document.getElementById('price').value;
 
-    const quantity = Number(document.getElementById('quantity').value);
-    const desconto = Number(document.getElementById('desconto').value)
+    const quantity = document.getElementById('quantity').value;
+    const desconto = document.getElementById('desconto').value
 
     const valor = price * quantity;
     const desc = desconto/100 * valor;
     const finalResult = valor - desc;
 
-    if(isNaN(price) || isNaN(quantity) || isNaN(desconto)){
+    
+    if(price === "" || quantity === "" || desconto === ""){
+        
+        alert("Preencha bem os campos")
+        
+    }
 
-        alert("Dá uma olhada nos campos")
+    else if(isNaN(price) || isNaN(quantity) || isNaN(desconto)){
+
+        alert("Os campos só podem ser preenchidos com números")
 
     }
 
-    else if(price >= 0 || quantity >= 0 || desconto >=0 ){
+    else if(price <= 0 || quantity <= 0){
 
-        alert("Dá uma olhada nos campos")
+        alert("O preço ou a quantidade não podem ser igual a 0")
 
     }
 
-    else if (desconto > 100){
+    else if (desconto > 100 ){
 
-        alert("Desconto não pode ser mais do 100%")
+        alert("Desconto nao pode ser mais que 100")
 
     }
 
