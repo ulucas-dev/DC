@@ -2,14 +2,70 @@
 
     font-family: Verdana, sans-serif;
     font-weight: bolder;
-    font-size: 40pt;
+    font-size: 20pt;
 
 }
 
-.counterBox{
+#countLabel{
+
+    display: block;
+    text-align: center;
+    font-size: 10em;
+
+}
+
+#buttons{
 
     display: flex;
-    flex-direction: column;
-    
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+
+}
+
+#buttons button{
+
+    border: none;
+    border-radius: 10px;
+    padding: 8px 20px;
+    transition: background-color 0.25s;
+}
+
+
+#subButton{
+
+    background-color: rgba(239, 33, 33, 0.768);
+
+}
+
+#subButton:hover{
+
+    background-color: rgba(171, 30, 30, 0.843);
+
+
+}
+
+#igButton{
+
+    background-color: rgb(127, 185, 255);
+
+}
+
+#igButton:hover{
+
+    background-color: rgb(62, 114, 182);
+
+}
+
+#adButton{
+
+    background-color: rgba(85, 226, 83, 0.768);
+
+}
+
+#adButton:hover{
+
+    background-color: rgba(59, 166, 57, 0.857);
 
 }
