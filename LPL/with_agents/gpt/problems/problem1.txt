@@ -1,0 +1,29 @@
+
+
+Exercício 1 — Calculadora de compras
+Contexto:
+
+Imagina que estás a desenvolver um pequeno sistema para uma loja.
+
+O sistema precisa de calcular o valor total de uma compra, sabendo o preço de um produto e a quantidade comprada.
+
+O problema:
+
+Um cliente comprou 4 unidades de um produto que custa 250 Kz cada.
+
+O programa deve:
+1. Guardar o preço do produto.
+2. Guardar a quantidade comprada.
+3. Calcular o valor total da compra.
+4. Apresentar o resultado na consola.
+Resultado esperado:
+O valor total da compra é: 1000 Kz
+
+
+A tua missão
+Tenta resolver o exercício em JavaScript.
+
+Se ainda não souberes escrever o código, apresenta a tua solução em pseudocódigo, por exemplo:
+INÍCIO
+    ...
+FIM
