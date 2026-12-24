@@ -1,7 +1,0 @@
-
-
-1. Obter os valores dos campos HTML.
-2. Verificar se algum campo está vazio.
-3. Converter os valores em números.
-4. Verificar se o desconto está entre 0 e 100.
-5. Se tudo estiver correto, calcular e apresentar os resultados.

@@ -1,0 +1,19 @@
+body{
+
+    text-align: center;
+
+}
+
+button{
+
+    font-family: Verdana, sans-serif;
+    padding: 20px 40px;
+    font-size: 20pt;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    text-transform: uppercase;
+    cursor: pointer;
+
+}
